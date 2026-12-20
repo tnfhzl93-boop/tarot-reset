@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reset Tarot — Free 3-Card Tarot Reading &amp; Your 2027 Year Card</title>
+<meta name="description" content="Draw three tarot cards for free — past, present and advice, or love, work and money. Flip your own cards, see your reading as one clear thread, save it or share it. No sign-up, nothing leaves your browser.">
+<meta name="theme-color" content="#0b1615">
+<link rel="canonical" href="https://tnfhzl93-boop.github.io/tarot-reset/">
+<meta property="og:title" content="Reset Tarot — Free 3-Card Tarot Reading &amp; 2027 Year Card">
+<meta property="og:description" content="Pick three cards, flip them, and read your year. Free, private, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tnfhzl93-boop.github.io/tarot-reset/">
+<meta property="og:image" content="https://tnfhzl93-boop.github.io/tarot-reset/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Reset Tarot","url":"https://tnfhzl93-boop.github.io/tarot-reset/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free 3-card tarot reading, card of the day and 2027 personal year card calculator. Runs entirely in your browser."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is the tarot reading really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The three-card reading, the card of the day, the one-card pull and the 2027 year card are all free, with no sign-up, no email and no locked result. A paid 2027 workbook is offered afterwards if you want to go deeper — the free reading is complete on its own."}},
+{"@type":"Question","name":"Does the site store my question or my cards?","acceptedAnswer":{"@type":"Answer","text":"No. The shuffle and draw happen in your browser. Anything you type into the question box stays on your device, and saved readings are kept only in your browser's local storage."}},
+{"@type":"Question","name":"How does a three-card tarot reading work?","acceptedAnswer":{"@type":"Answer","text":"Hold a question in mind, pick three cards from the shuffled deck, and read them in order. In the Past · Present · Advice spread the first card names what shaped the situation, the second what is true now, and the third where to put your energy next."}},
+{"@type":"Question","name":"What does a reversed card mean?","acceptedAnswer":{"@type":"Answer","text":"A reversed card keeps the card's core theme but suggests it is blocked, delayed, turned inward or overdone. It is not automatically bad news — it usually points to where the energy is out of balance."}},
+{"@type":"Question","name":"What is the 2027 year card?","acceptedAnswer":{"@type":"Answer","text":"2027 adds up to 11, which tarot reads as Justice — a year of fair, honest choices. Your personal 2027 year card is worked out from your birth month and day plus the digits of 2027, then matched to a Major Arcana card."}},
+{"@type":"Question","name":"Does tarot predict the future?","acceptedAnswer":{"@type":"Answer","text":"No. Tarot here is a mirror for reflection, not a forecast. Use it to look at your situation from a fresh angle; medical, legal and money decisions belong with professionals."}}]}
+</script>
+</head>
+<body class="page-home">
+<a class="skip" href="#reading">Skip to the free reading</a>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Reset Tarot home">
+    <span class="brand-mark" aria-hidden="true">☾</span><span class="brand-name">Reset Tarot</span>
+  </a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#reading">Free reading</a>
+    <a href="#year-card">2027 year card</a>
+    <a href="meanings.html">Card meanings</a>
+    <a class="nav-cta" href="#guide" data-cta="header">2027 guide</a>
+  </nav>
+  <button class="journal-btn" id="journal-open" type="button" aria-label="Open my saved readings">
+    <span aria-hidden="true">✦</span> My readings <span class="journal-count" id="journal-count">0</span>
+  </button>
+</header>
+
+<main>
+  <!-- ───────────────────────── HERO ───────────────────────── -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Free · No sign-up · Nothing leaves your browser</p>
+        <h1>Three cards.<br><em>One clear next step.</em></h1>
+        <p class="lede">Shuffle the deck, pick your own three cards, and watch them flip one by one. You get a plain-English reading for every card — and one thread that ties them together.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#reading">Draw my cards</a>
+          <a class="btn btn-ghost btn-lg" href="#year-card">My 2027 year card</a>
+        </div>
+        <ul class="hero-points">
+          <li>Full reading, not a locked preview</li>
+          <li>Save it, copy it or share it as an image</li>
+          <li>78 original card meanings included</li>
+        </ul>
+      </div>
+      <div class="hero-deck" aria-hidden="true">
+        <div class="hero-card hc-1"><span class="hc-inner"></span></div>
+        <div class="hero-card hc-2"><span class="hc-inner"></span></div>
+        <div class="hero-card hc-3"><span class="hc-inner"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── READING APP ───────────────────────── -->
+  <section class="app-section" id="reading">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">The free reading</p>
+        <h2>Pick your spread</h2>
+        <p>Choose how you want to look at things, hold a question in mind (or leave it blank), then shuffle and draw.</p>
+      </header>
+
+      <div class="spread-picker" id="spread-picker" role="radiogroup" aria-label="Choose a spread">
+        <button type="button" class="spread-opt is-active" role="radio" aria-checked="true" data-spread="ppa">
+          <span class="so-num">3 cards</span>
+          <b>Past · Present · Advice</b>
+          <em>See the story you're in, and where to put your energy next.</em>
+        </button>
+        <button type="button" class="spread-opt" role="radio" aria-checked="false" data-spread="lwm">
+          <span class="so-num">3 cards</span>
+          <b>Love · Work · Money</b>
+          <em>One card for each part of life you're actually living.</em>
+        </button>
+        <button type="button" class="spread-opt" role="radio" aria-checked="false" data-spread="one">
+          <span class="so-num">1 card</span>
+          <b>One-card check-in</b>
+          <em>A single card for the question you're holding right now.</em>
+        </button>
+      </div>
+
+      <div class="reading-setup">
+        <div class="field">
+          <label for="question">Your question <span>optional · stays on this device</span></label>
+          <input id="question" type="text" maxlength="140" placeholder="e.g. What do I need to understand about my work right now?" autocomplete="off">
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="rev-toggle" checked>
+          <span class="switch-ui" aria-hidden="true"></span>
+          <span class="switch-label">Include reversed cards</span>
+        </label>
+        <div class="setup-actions">
+          <button type="button" class="btn btn-ghost" id="btn-shuffle"><span aria-hidden="true">⟳</span> Shuffle the deck</button>
+          <button type="button" class="btn btn-primary" id="btn-auto">Let the deck choose</button>
+        </div>
+      </div>
+
+      <div class="deck-wrap" id="deck-wrap">
+        <p class="deck-hint" id="pick-status" aria-live="polite">Shuffle, then tap 3 cards from the deck — they are read left to right.</p>
+        <div class="deck" id="deck" aria-label="Face-down deck"></div>
+      </div>
+
+      <div class="reading-board" id="reading-board">
+        <div class="slots" id="slots"></div>
+        <div class="thread" id="thread" hidden></div>
+        <div class="result-tools" id="result-tools" hidden>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-save">✦ Save to my readings</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">⧉ Copy reading</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-share">↗ Share link</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-image">↓ Save as image</button>
+          <button type="button" class="btn btn-text btn-sm" id="btn-restart">Start a new reading</button>
+        </div>
+      </div>
+
+      <!-- AdSense slot: paste your AdSense unit <ins> code inside this container after approval -->
+      <aside class="ad-slot" id="ad-slot-main" aria-label="Advertisement" hidden>
+        <span class="ad-tag">Advertisement</span>
+        <div class="ad-inner" data-ad-slot="result-bottom"></div>
+      </aside>
+
+      <!-- ───────────── Paid guide CTA ───────────── -->
+      <section class="guide-cta" id="guide">
+        <div class="guide-copy">
+          <p class="eyebrow">Go deeper · optional</p>
+          <h2>The 2027 Tarot &amp; Reset Guide</h2>
+          <p class="guide-sub">A 34-page printable workbook for the whole year ahead. Do one 13-card year-ahead spread in a single sitting, then let each month page hold you to it.</p>
+          <ul class="guide-list">
+            <li><b>The 13-card year-ahead spread</b> — one theme card + one card for every month of 2027, with a record sheet.</li>
+            <li><b>12 monthly pages</b> — a real 2027 calendar, a three-card micro spread (release · build · watch) and a prompt for each month.</li>
+            <li><b>All 22 Major Arcana + suit cheat sheets</b> — keywords, upright and reversed, in one glance.</li>
+            <li><b>Your 2027 review</b> — twelve questions to answer in December, plus your personal year number table.</li>
+          </ul>
+          <p class="guide-meta">PDF · US Letter + A4 · print at home or use in GoodNotes / Notability · one-time purchase, no subscription</p>
+          <div class="guide-actions">
+            <a class="btn btn-primary btn-lg" href="https://ratecrafttools.gumroad.com/" data-guide-link target="_blank" rel="noopener">Get the guide — $6.99 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-text" href="meanings.html">Browse all 78 card meanings</a>
+          </div>
+          <p class="guide-fine">Instant download from our Gumroad store (Ratecraft Studio). Prefer to plan first? <a href="https://ratecrafttools.gumroad.com/" target="_blank" rel="noopener">The 2027 Reset Planner</a> is in the same store.</p>
+        </div>
+        <figure class="guide-cover">
+          <img src="assets/guide-cover.png" alt="Cover of The 2027 Tarot &amp; Reset Guide: deep green cover with three tarot cards and gold lettering" width="520" height="672" loading="lazy">
+        </figure>
+      </section>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── CARD OF THE DAY ───────────────────────── -->
+  <section class="band" id="daily">
+    <div class="wrap daily-wrap">
+      <div class="daily-copy">
+        <p class="eyebrow">Today's card · <span id="daily-date">—</span></p>
+        <h2>One card for the whole day</h2>
+        <p>Everyone who opens this page today gets the same card. It changes at midnight, your time — so come back tomorrow for the next one.</p>
+        <div class="daily-text" id="daily-text"></div>
+        <div class="daily-actions">
+          <button type="button" class="btn btn-primary" id="btn-daily-reading">Do a 3-card reading</button>
+        </div>
+      </div>
+      <div class="daily-card" id="daily-card" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── 2027 YEAR CARD ───────────────────────── -->
+  <section class="band band-alt" id="year-card">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">2027 · an 11 year</p>
+        <h2>What is my 2027 year card?</h2>
+        <p>2027 adds up to 11 (2 + 0 + 2 + 7) — the number of <b>Justice</b>, the card of fair, honest choices. Add your birth month and day to get your own personal year number and the Major Arcana card that goes with it. Your birthday stays in your browser.</p>
+      </header>
+      <form class="year-form" id="year-form" novalidate>
+        <div class="field">
+          <label for="yb-month">Birth month</label>
+          <select id="yb-month" name="month"></select>
+        </div>
+        <div class="field">
+          <label for="yb-day">Day</label>
+          <select id="yb-day" name="day"></select>
+        </div>
+        <button class="btn btn-primary" type="submit">Reveal my 2027 card</button>
+      </form>
+      <div class="year-result" id="year-result" hidden></div>
+      <div class="year-universal">
+        <div class="yu-num">11</div>
+        <div>
+          <h3>The year itself — Justice, XI</h3>
+          <p>2027 is a year that asks for clean, fair choices: contracts read properly, money counted honestly, relationships met halfway. The card for a personal year number shows the <em>theme</em> you'll meet it through — not a promise or a prophecy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── HOW IT WORKS ───────────────────────── -->
+  <section class="band" id="how">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Reading three cards, in plain English</h2>
+        <p>You don't need to memorise a book. Read the cards as one sentence: this came before, this is happening now, this is what to do next.</p>
+      </header>
+      <ol class="how-grid">
+        <li>
+          <span class="how-num">01</span>
+          <h3>Ask something open</h3>
+          <p>“What do I need to understand about my work right now?” works better than “Will I get the job?” You are looking for a next step, not a verdict.</p>
+        </li>
+        <li>
+          <span class="how-num">02</span>
+          <h3>Pick your own cards</h3>
+          <p>Shuffle the deck, then tap the cards that feel right. Each card flips where it lands — upright, or reversed when the energy is turned inward.</p>
+        </li>
+        <li>
+          <span class="how-num">03</span>
+          <h3>Read the thread</h3>
+          <p>Under the three cards the reading is drawn together: how many Major Arcana showed up, which suit dominates, and one sentence to carry into the week.</p>
+        </li>
+      </ol>
+      <div class="how-links">
+        <a class="btn btn-ghost" href="meanings.html">All 78 card meanings</a>
+        <a class="btn btn-ghost" href="#reading">Start a reading</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── FAQ ───────────────────────── -->
+  <section class="band band-alt" id="faq">
+    <div class="wrap faq-wrap">
+      <header class="sec-head">
+        <p class="eyebrow">Questions</p>
+        <h2>Before you shuffle</h2>
+      </header>
+      <details open>
+        <summary>Is the tarot reading really free?</summary>
+        <p>Yes. The three-card reading, the card of the day, the one-card pull and the 2027 year card are free, with no sign-up, no email and no locked result. A paid 2027 workbook is offered afterwards if you want to go deeper — the free reading is complete on its own.</p>
+      </details>
+      <details>
+        <summary>Does the site store my question or my cards?</summary>
+        <p>No. The shuffle and draw happen in your browser. Anything you type into the question box stays on your device, and saved readings are kept only in your browser's local storage — clear them any time from “My readings”.</p>
+      </details>
+      <details>
+        <summary>How does a three-card tarot reading work?</summary>
+        <p>Hold a question in mind, pick three cards from the shuffled deck, and read them in order. In Past · Present · Advice the first card names what shaped the situation, the second what is true now, and the third where to put your energy next.</p>
+      </details>
+      <details>
+        <summary>What does a reversed card mean?</summary>
+        <p>A reversed card keeps the card's core theme but suggests it is blocked, delayed, turned inward or overdone. It is not automatically bad news — it usually points to where the energy is out of balance.</p>
+      </details>
+      <details>
+        <summary>What is the 2027 year card?</summary>
+        <p>2027 adds up to 11, which tarot reads as Justice — a year of fair, honest choices. Your personal year number is your birth month + birth day + the digits of 2027, reduced to 1–9 (keeping the master numbers 11 and 22), and each number matches a Major Arcana card.</p>
+      </details>
+      <details>
+        <summary>Does tarot predict the future?</summary>
+        <p>No. Tarot here is a mirror for reflection, not a forecast. Use it to look at your situation from a fresh angle; medical, legal and money decisions belong with professionals.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <p><b>Reset Tarot</b> · a free reflection tool by Ratecraft Studio</p>
+      <nav aria-label="Footer">
+        <a href="#reading">Free reading</a>
+        <a href="#year-card">2027 year card</a>
+        <a href="meanings.html">Card meanings</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://ratecrafttools.gumroad.com/" target="_blank" rel="noopener">Gumroad store</a>
+      </nav>
+      <p class="fine">Tarot is used here as a mirror for reflection, not a forecast. It is not a substitute for medical, legal or financial advice. You are always the one who decides.</p>
+      <p class="fine">© 2026 Ratecraft Studio · Made for the quiet hour before a decision.</p>
+    </div>
+  </footer>
+</main>
+
+<!-- ───────────────────────── JOURNAL DRAWER ───────────────────────── -->
+<div class="drawer-backdrop" id="journal-backdrop" hidden></div>
+<aside class="drawer" id="journal-drawer" aria-label="My saved readings" aria-hidden="true">
+  <header class="drawer-head">
+    <div>
+      <p class="eyebrow">Kept on this device only</p>
+      <h2>My readings</h2>
+    </div>
+    <button class="icon-btn" id="journal-close" type="button" aria-label="Close my readings">✕</button>
+  </header>
+  <p class="drawer-note">Saved in this browser's local storage. Nothing is uploaded — clearing your browser data removes them too.</p>
+  <div class="journal-list" id="journal-list"></div>
+  <p class="journal-empty" id="journal-empty">No saved readings yet. After you draw your cards, press “Save to my readings”.</p>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/cards.js"></script>
+<script src="assets/art.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

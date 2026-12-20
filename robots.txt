@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tnfhzl93-boop.github.io/tarot-reset/sitemap.xml
