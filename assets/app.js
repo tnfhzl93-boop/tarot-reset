@@ -14,7 +14,7 @@
   /* Edit these three lines after the Gumroad listing is published. */
   var CONFIG = {
     siteUrl: 'https://tnfhzl93-boop.github.io/tarot-reset/',
-    guideUrl: 'https://ratecrafttools.gumroad.com/',   /* replace with .../l/2027-tarot-reset-guide when live */
+    guideUrl: 'https://ratecrafttools.gumroad.com/l/2027-tarot-reset-guide', /* 2026-12-27 published */
     gaId: ''                                            /* paste a GA4 id here (or load gtag in index.html) to enable events */
   };
 
